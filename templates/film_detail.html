@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="film-detail">
+  <header>
+    <h1>{{ film.title }} <small>({{ film.year }})</small></h1>
+    <div class="genres">Genres: {{ ", ".join(film.genres) }}</div>
+    <div class="actors">Starring: {{ ", ".join(film.actors) }}</div>
+  </header>
+  <div class="actions">
+    <button class="btn fav-btn" data-title="{{ film.title }}">Add to Favorites</button>
+    <button class="btn trivia-btn" data-title="{{ film.title }}">Show Trivia</button>
+  </div>
+  <article class="trivia-block" id="trivia-block">
+    <h3>Trivia</h3>
+    <p id="trivia-text">{{ trivia }}</p>
+  </article>
+  <aside class="details-widget">
+    <h3>Details Widget</h3>
+    <ul>
+      <li><strong>Title:</strong> {{ film.title }}</li>
+      <li><strong>Year:</strong> {{ film.year }}</li>
+      <li><strong>Genres:</strong> {{ ", ".join(film.genres) }}</li>
+      <li><strong>Actors:</strong> {{ ", ".join(film.actors) }}</li>
+      {% if film.facts %}
+      <li><strong>Facts count:</strong> {{ film.facts|length }}</li>
+      {% endif %}
+    </ul>
+  </aside>
+</section>
+{% endblock %}

@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="grid">
+  <div class="column chat">
+    <h2>Chat</h2>
+    <div id="chatWindow" class="chat-window">
+      {% for msg in chat %}
+        <div class="msg {{ msg.role }}">{{ msg.text }}</div>
+      {% endfor %}
+    </div>
+    <form id="chatForm" class="chat-form">
+      <input type="text" id="chatInput" placeholder="Say hi, ask for recommendations, or request trivia..." />
+      <button type="submit" class="btn">Send</button>
+    </form>
+  </div>
+  <div class="column films">
+    <h2>Films</h2>
+    <div class="film-grid">
+      {% for f in films %}
+        <div class="film-card">
+          <div class="film-header">
+            <a class="film-title" href="{{ url_for('film_detail', slug=f.title|lower|replace(' ', '-')|replace(':','')|replace("'","")|replace(',','')) }}">
+              {{ f.title }}
+            </a>
+            <span class="film-year">({{ f.year }})</span>
+          </div>
+          <div class="film-genres">{{ ", ".join(f.genres) }}</div>
+          <div class="film-actions">
+            <button class="btn small fav-btn" data-title="{{ f.title }}">Add to Favorites</button>
+            <button class="btn small trivia-btn" data-title="{{ f.title }}">Trivia</button>
+          </div>
+          <div class="trivia" id="trivia-{{ loop.index }}"></div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

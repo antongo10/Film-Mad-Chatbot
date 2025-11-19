@@ -1,0 +1,72 @@
+[
+  {
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "genres": ["drama"],
+    "actors": ["Tim Robbins", "Morgan Freeman"],
+    "facts": ["It is consistently ranked among the greatest films of all time."]
+  },
+  {
+    "title": "The Godfather",
+    "year": 1972,
+    "genres": ["crime", "drama"],
+    "actors": ["Marlon Brando", "Al Pacino"],
+    "facts": ["Won Best Picture at the 45th Academy Awards."]
+  },
+  {
+    "title": "Inception",
+    "year": 2010,
+    "genres": ["sci-fi", "thriller"],
+    "actors": ["Leonardo DiCaprio", "Joseph Gordon-Levitt"],
+    "facts": ["Its iconic hallway fight was filmed using rotating sets."]
+  },
+  {
+    "title": "Mad Max: Fury Road",
+    "year": 2015,
+    "genres": ["action", "adventure"],
+    "actors": ["Tom Hardy", "Charlize Theron"],
+    "facts": ["Over 80% of the film's effects were practical stunts."]
+  },
+  {
+    "title": "Spirited Away",
+    "year": 2001,
+    "genres": ["animation", "fantasy"],
+    "actors": ["Rumi Hiiragi", "Miyu Irino"],
+    "facts": ["First anime film to win an Academy Award for Best Animated Feature."]
+  },
+  {
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genres": ["action", "crime", "drama"],
+    "actors": ["Christian Bale", "Heath Ledger"],
+    "facts": ["Heath Ledger won a posthumous Oscar for his portrayal of the Joker."]
+  },
+  {
+    "title": "Parasite",
+    "year": 2019,
+    "genres": ["thriller", "drama"],
+    "actors": ["Song Kang-ho", "Cho Yeo-jeong"],
+    "facts": ["First non-English language film to win Best Picture at the Oscars."]
+  },
+  {
+    "title": "Interstellar",
+    "year": 2014,
+    "genres": ["sci-fi", "drama"],
+    "actors": ["Matthew McConaughey", "Anne Hathaway"],
+    "facts": ["The black hole visualization was informed by real physics and generated new insights."]
+  },
+  {
+    "title": "The Grand Budapest Hotel",
+    "year": 2014,
+    "genres": ["comedy", "drama"],
+    "actors": ["Ralph Fiennes", "Tony Revolori"],
+    "facts": ["Known for its meticulous production design and symmetrical shots."]
+  },
+  {
+    "title": "La La Land",
+    "year": 2016,
+    "genres": ["romance", "drama"],
+    "actors": ["Ryan Gosling", "Emma Stone"],
+    "facts": ["Famously announced as Best Picture by mistake at the Oscars before the correction to Moonlight."]
+  }
+]

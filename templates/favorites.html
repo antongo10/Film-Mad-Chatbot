@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block content %}
+<section>
+  <h2>Your Favorites</h2>
+  {% if films %}
+    <div class="film-grid">
+      {% for f in films %}
+        <div class="film-card">
+          <div class="film-header">
+            <a class="film-title" href="{{ url_for('film_detail', slug=f.title|lower|replace(' ', '-')|replace(':','')|replace("'","")|replace(',','')) }}">
+              {{ f.title }}
+            </a>
+            <span class="film-year">({{ f.year }})</span>
+          </div>
+          <div class="film-genres">{{ ", ".join(f.genres) }}</div>
+          <div class="film-actions">
+            <button class="btn small trivia-btn" data-title="{{ f.title }}">Trivia</button>
+          </div>
+          <div class="trivia"></div>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <p>No favorites yet. Add some from the Home page!</p>
+  {% endif %}
+</section>
+{% endblock %}
